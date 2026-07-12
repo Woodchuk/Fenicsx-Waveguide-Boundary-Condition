@@ -63,7 +63,7 @@ f = 16.5 #frequency of operation GHz
 c = 300.0 #speed of light
 #lm = 0.565
 lm = 1.2
-mode = 0 
+mode = 0 #Set to 0 for incident TE10 mode or to 1 for the TE20 mode (the only two modes considered at this point).
 
 comm = M.COMM_WORLD
 mpiRank = comm.rank
